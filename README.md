@@ -69,5 +69,5 @@ of the pairs is removed at random and the growth restarts. About one to two minu
     gcc -O3 -o grow grow.c
     ./grow 23 15 0 4000 80 100 11 > code.txt
 
-Author: whiteshade15. Found and checked with the help of Claude (Anthropic), an AI assistant. Previous values credited to
+Author: Cyrus White (whiteshade15). Found and checked with the help of Claude (Anthropic), an AI assistant. Previous values credited to
 N. Aboluion (PhD thesis, 2011), Montemanni, Smith and Koul, and the survey arXiv:1607.00266.
