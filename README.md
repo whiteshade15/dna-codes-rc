@@ -1,4 +1,4 @@
-# Sixteen new lower bounds for DNA codes with constant GC-content and the reverse-complement constraint
+# Twenty-two new lower bounds for DNA codes with constant GC-content and the reverse-complement constraint
 
 A4^{GC,RC}(n,d,w) is the largest set C of words of length n over {A,C,G,T} such that every word has exactly
 w letters in {C,G}, any two words differ in at least d positions (Hamming distance), and d(x, rc(y)) >= d for all
@@ -7,18 +7,24 @@ pairing with the wrong partner (DNA computing, DNA storage, barcodes). Below, w 
 
 | (n, d, w) | best value we found in the literature | new |
 |---|---|---|
+| (23, 13, 11) | 336 | **416** |
 | (23, 15, 11) | 57 | **66** |
 | (25, 14, 12) | 480 | **591** |
+| (26, 14, 13) | 977 | **1226** |
 | (26, 15, 13) | 351 | **428** |
+| (27, 14, 13) | 1927 | **2536** |
 | (27, 15, 13) | 655 | **842** |
 | (27, 17, 13) | 114 | **128** |
 | (27, 18, 13) | 56 | **60** |
 | (28, 16, 14) | 459 | **603** |
 | (28, 17, 14) | 194 | **237** |
 | (28, 18, 14) | 93 | **103** |
+| (29, 15, 14) | 2599 | **3526** |
+| (29, 16, 14) | 898 | **1189** |
 | (29, 17, 14) | 353 | **439** |
 | (29, 18, 14) | 155 | **181** |
 | (29, 19, 14) | 77 | **83** |
+| (30, 16, 15) | 1767 | **2438** |
 | (30, 17, 15) | 546 | **843** |
 | (30, 18, 15) | 266 | **334** |
 | (30, 19, 15) | 127 | **142** |
