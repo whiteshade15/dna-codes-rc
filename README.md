@@ -1,4 +1,4 @@
-# Two new lower bounds for DNA codes with constant GC-content and the reverse-complement constraint
+# Sixteen new lower bounds for DNA codes with constant GC-content and the reverse-complement constraint
 
 A4^{GC,RC}(n,d,w) is the largest set C of words of length n over {A,C,G,T} such that every word has exactly
 w letters in {C,G}, any two words differ in at least d positions (Hamming distance), and d(x, rc(y)) >= d for all
@@ -9,6 +9,20 @@ pairing with the wrong partner (DNA computing, DNA storage, barcodes). Below, w 
 |---|---|---|
 | (23, 15, 11) | 57 | **66** |
 | (25, 14, 12) | 480 | **591** |
+| (26, 15, 13) | 351 | **428** |
+| (27, 15, 13) | 655 | **842** |
+| (27, 17, 13) | 114 | **128** |
+| (27, 18, 13) | 56 | **60** |
+| (28, 16, 14) | 459 | **603** |
+| (28, 17, 14) | 194 | **237** |
+| (28, 18, 14) | 93 | **103** |
+| (29, 17, 14) | 353 | **439** |
+| (29, 18, 14) | 155 | **181** |
+| (29, 19, 14) | 77 | **83** |
+| (30, 17, 15) | 546 | **843** |
+| (30, 18, 15) | 266 | **334** |
+| (30, 19, 15) | 127 | **142** |
+| (30, 20, 15) | 65 | **68** |
 
 ## Where the previous values come from
 The published tables give the maximum over w. We also applied the standard derivations to every published value:
@@ -17,8 +31,10 @@ The published tables give the maximum over w. We also applied the standard deriv
   change; the middle A faces the T of every reverse complement, so the reverse-complement distances grow by 1.
 - A(n+2,d) >= A(n,d) (insert two letters in the middle).
 - A(n-1,d-1) >= A(n,d)/2 for odd n (delete the middle position, keep one GC class) and A(n-2,d-2) >= A(n,d)/3
-  (delete two symmetric positions, keep the largest GC class). For the two cells above, even a derivation that kept
-  every word of its source code would stay below the new sizes, because every possible source has fewer words.
+  (delete two symmetric positions, keep the largest GC class). For (23,15) and (25,14), even a derivation that kept
+  every word of its source code would stay below the new sizes. For n = 26..30 the "best value" column is the largest
+  value obtained from the tables (n <= 30) by all these rules; we had no tables for n = 31, 32, whose codes could, after
+  deleting positions, give more at n = 29, 30.
 
 Previous values:
 - (23,15): 57 is the direct table value (Montemanni, Smith and Koul, as given in N. Aboluion, *The construction of DNA codes using a computer algebra system*,
@@ -28,6 +44,7 @@ Previous values:
 
 Not claimed: our 206-word code for (22,13). The tables give 192, but deleting two symmetric positions from Aboluion's
 320-word linear code at (24,16) guarantees 107 words and could give up to 320; we could not rebuild that code to check.
+- n = 26..30: values from Aboluion 2011 Tables 10.64 and 10.72, survey Table XIII and idkyet312, after the derivations.
 - (25,14): 480 is the direct table value (same sources). Lifting Aboluion's linear code A(24,16) >= 320 (Tables 10.64 and 10.72)
   gives less, and no code of length 26 to 29 with enough distance has more than 591 words in these tables.
 
