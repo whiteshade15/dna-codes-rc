@@ -37,7 +37,7 @@ int main(int argc,char**argv){n=atoi(argv[1]);d=atoi(argv[2]);int m=atoi(argv[3]
     int fails=0;while(fails<tries){u64 x;if(lsfind(ls,&x)){addorb(x);fails=0;}else fails++; if(difftime(time(0),T)>secs)break;}
     if(nc>nbest){nbest=nc;memcpy(best,code,8*nc);fprintf(stderr,"size %d (%d orbits) t=%.0f\n",nc/2,norb,difftime(time(0),T));}
     // perturb: drop ~1/3 orbits at random (renumber)
-    int alive[4096],na=0;for(int i=0;i<nc;i++){int o=orbof[i];int f=0;for(int j=0;j<na;j++)if(alive[j]==o){f=1;break;}if(!f)alive[na++]=o;}
+    static int alive[MAXC];int na=0;for(int i=0;i<nc;i++){int o=orbof[i];int f=0;for(int j=0;j<na;j++)if(alive[j]==o){f=1;break;}if(!f)alive[na++]=o;}
     int kill=1+na/3;for(int t=0;t<kill&&na;t++){int r=rnd()%na;delorb(alive[r]);alive[r]=alive[--na];}
   }
   printf("# n=%d d=%d w=%d mult=%d size=%d\n",n,d,w,m,nbest/2);
